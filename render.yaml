@@ -1,0 +1,12 @@
+# Render Blueprint（静的サイト）
+# https://render.com/docs/blueprint-spec
+#
+# 使い方: ダッシュボードで Blueprint として接続するか、
+# 手動の Static Site で下記と同じ Build / Publish を指定しても同じです。
+
+services:
+  - type: web
+    name: claim-survival
+    runtime: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
